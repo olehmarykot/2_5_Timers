@@ -1,0 +1,354 @@
+ *  Executing task: platformio device monitor --environment esp32-s3-devkitc-1 
+
+--- Terminal on /dev/cu.usbmodem5CBC0268201 | 115200 8-N-1
+--- Available filters and text transformations: debug, default, direct, esp32_exception_decoder, hexlify, log2file, nocontrol, printable, send_on_enter, time
+--- More details at https://bit.ly/pio-monitor-filters
+--- Quit: Ctrl+C | Menu: Ctrl+T | Help: Ctrl+T followed by Ctrl+H
+E (5282) task_wdt: Task watchdog got triggered. The following tasks/users did not reset the watchdog in time:
+E (5282) task_wdt:  - led_timer_health (CPU 0/1)
+E (5282) task_wdt: Tasks currently running:
+E (5282) task_wdt: CPU 0: IDLE0
+E (5282) task_wdt: CPU 1: IDLE1
+E (5282) task_wdt: Print CPU 0 (current core) backtrace
+
+
+Backtrace: 0x4200610E:0x3FC936E0 0x420065F8:0x3FC93700 0x40377DAD:0x3FC93730 0x4037869B:0x3FC99AC0 0x42005C1A:0x3FC99AE0 0x4037B6D5:0x3FC99B00 0x4037A75D:0x3FC99B20
+
+E (5282) task_wdt: Aborting.
+E (5282) task_wdt: Print CPU 1 backtrace
+
+
+
+
+Backtrace: 0x4037869b:0x3fc9a220 0x42005c1a:0x3fc9a240 0x4037b6d5:0x3fc9a260 0x4037a75d:0x3fc9a280
+
+
+
+
+ELF file SHA256: 816dfc1af
+
+Rebooting...
+ESP-ROM:esp32s3-20210327
+Build:Mar 27 2021
+rst:0xc (RTC_SW_CPU_RST),boot:0xb (SPI_FAST_FLASH_BOOT)
+Saved PC:0x42006119
+SPIWP:0xee
+mode:DIO, clock div:1
+load:0x3fce2810,len:0x15a0
+load:0x403c8700,len:0x4
+load:0x403c8704,len:0xd20
+load:0x403cb700,len:0x2ee4
+entry 0x403c8920
+I (31) boot: ESP-IDF 5.4.0 2nd stage bootloader
+I (31) boot: compile time Dec 20 2026 22:08:07
+I (31) boot: Multicore bootloader
+I (31) boot: chip revision: v0.2
+I (34) boot: efuse block revision: v1.4
+I (38) boot.esp32s3: Boot SPI Speed : 80MHz
+I (42) boot.esp32s3: SPI Mode       : DIO
+I (45) boot.esp32s3: SPI Flash Size : 8MB
+I (49) boot: Enabling RNG early entropy source...
+I (54) boot: Partition Table:
+I (56) boot: ## Label            Usage          Type ST Offset   Length
+I (63) boot:  0 nvs              WiFi data        01 02 00009000 00006000
+I (69) boot:  1 phy_init         RF data          01 01 0000f000 00001000
+I (76) boot:  2 factory          factory app      00 00 00010000 00100000
+I (82) boot: End of partition table
+I (85) esp_image: segment 0: paddr=00010020 vaddr=3c020020 size=0a93ch ( 43324) map
+I (100) esp_image: segment 1: paddr=0001a964 vaddr=3fc92600 size=02a40h ( 10816) load
+I (103) esp_image: segment 2: paddr=0001d3ac vaddr=40374000 size=02c6ch ( 11372) load
+I (110) esp_image: segment 3: paddr=00020020 vaddr=42000020 size=18c2ch (101420) map
+I (133) esp_image: segment 4: paddr=00038c54 vaddr=40376c6c size=0b8b0h ( 47280) load
+I (144) esp_image: segment 5: paddr=0004450c vaddr=600fe100 size=0001ch (    28) load
+I (150) boot: Loaded app from partition at offset 0x10000
+I (150) boot: Disabling RNG early entropy source...
+I (162) cpu_start: Multicore app
+I (171) cpu_start: Pro cpu start user code
+I (171) cpu_start: cpu freq: 160000000 Hz
+I (171) app_init: Application information:
+I (171) app_init: Project name:     ESP32_Timers
+I (175) app_init: App version:      1
+I (178) app_init: Compile time:     Dec 20 2026 22:07:50
+I (184) app_init: ELF file SHA256:  816dfc1af...
+I (188) app_init: ESP-IDF:          5.4.0
+I (192) efuse_init: Min chip rev:     v0.0
+I (195) efuse_init: Max chip rev:     v0.99 
+I (199) efuse_init: Chip rev:         v0.2
+I (203) heap_init: Initializing. RAM available for dynamic allocation:
+I (210) heap_init: At 3FC95930 len 00053DE0 (335 KiB): RAM
+I (215) heap_init: At 3FCE9710 len 00005724 (21 KiB): RAM
+I (220) heap_init: At 3FCF0000 len 00008000 (32 KiB): DRAM
+I (225) heap_init: At 600FE11C len 00001ECC (7 KiB): RTCRAM
+I (231) spi_flash: detected chip: mxic
+I (234) spi_flash: flash io: dio
+W (237) spi_flash: Detected size(16384k) larger than the size in the binary image header(8192k). Using the size in the binary image header.
+I (249) sleep_gpio: Configure to isolate all GPIO pins in sleep state
+I (255) sleep_gpio: Enable automatic switching of GPIO sleep configuration
+I (262) main_task: Started on CPU0
+I (282) main_task: Calling app_main()
+I (282) gpio: GPIO[4]| InputEn: 0| OutputEn: 1| OpenDrain: 0| Pullup: 0| Pulldown: 0| Intr:0 
+I (282) LED_TIMER: Reset reason: 6
+I (282) LED_TIMER: LED ON
+I (292) LED_TIMER: Timers and watchdog initialized
+I (292) main_task: Returned from app_main()
+E (5282) task_wdt: Task watchdog got triggered. The following tasks/users did not reset the watchdog in time:
+E (5282) task_wdt:  - led_timer_health (CPU 0/1)
+E (5282) task_wdt: Tasks currently running:
+E (5282) task_wdt: CPU 0: IDLE0
+E (5282) task_wdt: CPU 1: IDLE1
+E (5282) task_wdt: Print CPU 0 (current core) backtrace
+
+
+Backtrace: 0x4200610E:0x3FC936E0 0x420065F8:0x3FC93700 0x40377DAD:0x3FC93730 0x4037869B:0x3FC99AC0 0x42005C1A:0x3FC99AE0 0x4037B6D5:0x3FC99B00 0x4037A75D:0x3FC99B20
+
+E (5282) task_wdt: Aborting.
+E (5282) task_wdt: Print CPU 1 backtrace
+
+
+
+
+Backtrace: 0x4037869b:0x3fc9a220 0x42005c1a:0x3fc9a240 0x4037b6d5:0x3fc9a260 0x4037a75d:0x3fc9a280
+
+
+
+
+ELF file SHA256: 816dfc1af
+
+Rebooting...
+ESP-ROM:esp32s3-20210327
+Build:Mar 27 2021
+rst:0xc (RTC_SW_CPU_RST),boot:0xb (SPI_FAST_FLASH_BOOT)
+Saved PC:0x42006119
+SPIWP:0xee
+mode:DIO, clock div:1
+load:0x3fce2810,len:0x15a0
+load:0x403c8700,len:0x4
+load:0x403c8704,len:0xd20
+load:0x403cb700,len:0x2ee4
+entry 0x403c8920
+I (31) boot: ESP-IDF 5.4.0 2nd stage bootloader
+I (31) boot: compile time Dec 20 2026 22:08:07
+I (31) boot: Multicore bootloader
+I (31) boot: chip revision: v0.2
+I (34) boot: efuse block revision: v1.4
+I (38) boot.esp32s3: Boot SPI Speed : 80MHz
+I (42) boot.esp32s3: SPI Mode       : DIO
+I (45) boot.esp32s3: SPI Flash Size : 8MB
+I (49) boot: Enabling RNG early entropy source...
+I (54) boot: Partition Table:
+I (56) boot: ## Label            Usage          Type ST Offset   Length
+I (63) boot:  0 nvs              WiFi data        01 02 00009000 00006000
+I (69) boot:  1 phy_init         RF data          01 01 0000f000 00001000
+I (76) boot:  2 factory          factory app      00 00 00010000 00100000
+I (82) boot: End of partition table
+I (85) esp_image: segment 0: paddr=00010020 vaddr=3c020020 size=0a93ch ( 43324) map
+I (100) esp_image: segment 1: paddr=0001a964 vaddr=3fc92600 size=02a40h ( 10816) load
+I (103) esp_image: segment 2: paddr=0001d3ac vaddr=40374000 size=02c6ch ( 11372) load
+I (110) esp_image: segment 3: paddr=00020020 vaddr=42000020 size=18c2ch (101420) map
+I (133) esp_image: segment 4: paddr=00038c54 vaddr=40376c6c size=0b8b0h ( 47280) load
+I (144) esp_image: segment 5: paddr=0004450c vaddr=600fe100 size=0001ch (    28) load
+I (150) boot: Loaded app from partition at offset 0x10000
+I (150) boot: Disabling RNG early entropy source...
+I (162) cpu_start: Multicore app
+I (171) cpu_start: Pro cpu start user code
+I (171) cpu_start: cpu freq: 160000000 Hz
+I (171) app_init: Application information:
+I (171) app_init: Project name:     ESP32_Timers
+I (175) app_init: App version:      1
+I (178) app_init: Compile time:     Dec 20 2026 22:07:50
+I (184) app_init: ELF file SHA256:  816dfc1af...
+I (188) app_init: ESP-IDF:          5.4.0
+I (192) efuse_init: Min chip rev:     v0.0
+I (195) efuse_init: Max chip rev:     v0.99 
+I (199) efuse_init: Chip rev:         v0.2
+I (203) heap_init: Initializing. RAM available for dynamic allocation:
+I (210) heap_init: At 3FC95930 len 00053DE0 (335 KiB): RAM
+I (215) heap_init: At 3FCE9710 len 00005724 (21 KiB): RAM
+I (220) heap_init: At 3FCF0000 len 00008000 (32 KiB): DRAM
+I (225) heap_init: At 600FE11C len 00001ECC (7 KiB): RTCRAM
+I (231) spi_flash: detected chip: mxic
+I (234) spi_flash: flash io: dio
+W (237) spi_flash: Detected size(16384k) larger than the size in the binary image header(8192k). Using the size in the binary image header.
+I (249) sleep_gpio: Configure to isolate all GPIO pins in sleep state
+I (255) sleep_gpio: Enable automatic switching of GPIO sleep configuration
+I (262) main_task: Started on CPU0
+I (282) main_task: Calling app_main()
+I (282) gpio: GPIO[4]| InputEn: 0| OutputEn: 1| OpenDrain: 0| Pullup: 0| Pulldown: 0| Intr:0 
+I (282) LED_TIMER: Reset reason: 6
+I (282) LED_TIMER: LED ON
+I (292) LED_TIMER: Timers and watchdog initialized
+I (292) main_task: Returned from app_main()
+E (5282) task_wdt: Task watchdog got triggered. The following tasks/users did not reset the watchdog in time:
+E (5282) task_wdt:  - led_timer_health (CPU 0/1)
+E (5282) task_wdt: Tasks currently running:
+E (5282) task_wdt: CPU 0: IDLE0
+E (5282) task_wdt: CPU 1: IDLE1
+E (5282) task_wdt: Print CPU 0 (current core) backtrace
+
+
+Backtrace: 0x4200610E:0x3FC936E0 0x420065F8:0x3FC93700 0x40377DAD:0x3FC93730 0x4037869B:0x3FC99AC0 0x42005C1A:0x3FC99AE0 0x4037B6D5:0x3FC99B00 0x4037A75D:0x3FC99B20
+
+E (5282) task_wdt: Aborting.
+E (5282) task_wdt: Print CPU 1 backtrace
+
+
+
+
+Backtrace: 0x4037869b:0x3fc9a220 0x42005c1a:0x3fc9a240 0x4037b6d5:0x3fc9a260 0x4037a75d:0x3fc9a280
+
+
+
+
+ELF file SHA256: 816dfc1af
+
+Rebooting...
+ESP-ROM:esp32s3-20210327
+Build:Mar 27 2021
+rst:0xc (RTC_SW_CPU_RST),boot:0xb (SPI_FAST_FLASH_BOOT)
+Saved PC:0x42006119
+SPIWP:0xee
+mode:DIO, clock div:1
+load:0x3fce2810,len:0x15a0
+load:0x403c8700,len:0x4
+load:0x403c8704,len:0xd20
+load:0x403cb700,len:0x2ee4
+entry 0x403c8920
+I (31) boot: ESP-IDF 5.4.0 2nd stage bootloader
+I (31) boot: compile time Dec 20 2026 22:08:07
+I (31) boot: Multicore bootloader
+I (31) boot: chip revision: v0.2
+I (34) boot: efuse block revision: v1.4
+I (38) boot.esp32s3: Boot SPI Speed : 80MHz
+I (42) boot.esp32s3: SPI Mode       : DIO
+I (45) boot.esp32s3: SPI Flash Size : 8MB
+I (49) boot: Enabling RNG early entropy source...
+I (54) boot: Partition Table:
+I (56) boot: ## Label            Usage          Type ST Offset   Length
+I (63) boot:  0 nvs              WiFi data        01 02 00009000 00006000
+I (69) boot:  1 phy_init         RF data          01 01 0000f000 00001000
+I (76) boot:  2 factory          factory app      00 00 00010000 00100000
+I (82) boot: End of partition table
+I (85) esp_image: segment 0: paddr=00010020 vaddr=3c020020 size=0a93ch ( 43324) map
+I (100) esp_image: segment 1: paddr=0001a964 vaddr=3fc92600 size=02a40h ( 10816) load
+I (103) esp_image: segment 2: paddr=0001d3ac vaddr=40374000 size=02c6ch ( 11372) load
+I (110) esp_image: segment 3: paddr=00020020 vaddr=42000020 size=18c2ch (101420) map
+I (133) esp_image: segment 4: paddr=00038c54 vaddr=40376c6c size=0b8b0h ( 47280) load
+I (144) esp_image: segment 5: paddr=0004450c vaddr=600fe100 size=0001ch (    28) load
+I (150) boot: Loaded app from partition at offset 0x10000
+I (150) boot: Disabling RNG early entropy source...
+I (162) cpu_start: Multicore app
+I (171) cpu_start: Pro cpu start user code
+I (171) cpu_start: cpu freq: 160000000 Hz
+I (171) app_init: Application information:
+I (171) app_init: Project name:     ESP32_Timers
+I (175) app_init: App version:      1
+I (178) app_init: Compile time:     Dec 20 2026 22:07:50
+I (184) app_init: ELF file SHA256:  816dfc1af...
+I (188) app_init: ESP-IDF:          5.4.0
+I (192) efuse_init: Min chip rev:     v0.0
+I (195) efuse_init: Max chip rev:     v0.99 
+I (199) efuse_init: Chip rev:         v0.2
+I (203) heap_init: Initializing. RAM available for dynamic allocation:
+I (210) heap_init: At 3FC95930 len 00053DE0 (335 KiB): RAM
+I (215) heap_init: At 3FCE9710 len 00005724 (21 KiB): RAM
+I (220) heap_init: At 3FCF0000 len 00008000 (32 KiB): DRAM
+I (225) heap_init: At 600FE11C len 00001ECC (7 KiB): RTCRAM
+I (231) spi_flash: detected chip: mxic
+I (234) spi_flash: flash io: dio
+W (237) spi_flash: Detected size(16384k) larger than the size in the binary image header(8192k). Using the size in the binary image header.
+I (249) sleep_gpio: Configure to isolate all GPIO pins in sleep state
+I (255) sleep_gpio: Enable automatic switching of GPIO sleep configuration
+I (262) main_task: Started on CPU0
+I (282) main_task: Calling app_main()
+I (282) gpio: GPIO[4]| InputEn: 0| OutputEn: 1| OpenDrain: 0| Pullup: 0| Pulldown: 0| Intr:0 
+I (282) LED_TIMER: Reset reason: 6
+I (282) LED_TIMER: LED ON
+I (292) LED_TIMER: Timers and watchdog initialized
+I (292) main_task: Returned from app_main()
+E (5282) task_wdt: Task watchdog got triggered. The following tasks/users did not reset the watchdog in time:
+E (5282) task_wdt:  - led_timer_health (CPU 0/1)
+E (5282) task_wdt: Tasks currently running:
+E (5282) task_wdt: CPU 0: IDLE0
+E (5282) task_wdt: CPU 1: IDLE1
+E (5282) task_wdt: Print CPU 0 (current core) backtrace
+
+
+Backtrace: 0x4200610E:0x3FC936E0 0x420065F8:0x3FC93700 0x40377DAD:0x3FC93730 0x4037869B:0x3FC99AC0 0x42005C1A:0x3FC99AE0 0x4037B6D5:0x3FC99B00 0x4037A75D:0x3FC99B20
+
+E (5282) task_wdt: Aborting.
+E (5282) task_wdt: Print CPU 1 backtrace
+
+
+
+
+Backtrace: 0x4037869b:0x3fc9a220 0x42005c1a:0x3fc9a240 0x4037b6d5:0x3fc9a260 0x4037a75d:0x3fc9a280
+
+
+
+
+ELF file SHA256: 816dfc1af
+
+Rebooting...
+ESP-ROM:esp32s3-20210327
+Build:Mar 27 2021
+rst:0xc (RTC_SW_CPU_RST),boot:0xb (SPI_FAST_FLASH_BOOT)
+Saved PC:0x42006119
+SPIWP:0xee
+mode:DIO, clock div:1
+load:0x3fce2810,len:0x15a0
+load:0x403c8700,len:0x4
+load:0x403c8704,len:0xd20
+load:0x403cb700,len:0x2ee4
+entry 0x403c8920
+I (31) boot: ESP-IDF 5.4.0 2nd stage bootloader
+I (31) boot: compile time Dec 20 2026 22:08:07
+I (31) boot: Multicore bootloader
+I (31) boot: chip revision: v0.2
+I (34) boot: efuse block revision: v1.4
+I (38) boot.esp32s3: Boot SPI Speed : 80MHz
+I (42) boot.esp32s3: SPI Mode       : DIO
+I (45) boot.esp32s3: SPI Flash Size : 8MB
+I (49) boot: Enabling RNG early entropy source...
+I (54) boot: Partition Table:
+I (56) boot: ## Label            Usage          Type ST Offset   Length
+I (63) boot:  0 nvs              WiFi data        01 02 00009000 00006000
+I (69) boot:  1 phy_init         RF data          01 01 0000f000 00001000
+I (76) boot:  2 factory          factory app      00 00 00010000 00100000
+I (82) boot: End of partition table
+I (85) esp_image: segment 0: paddr=00010020 vaddr=3c020020 size=0a93ch ( 43324) map
+I (100) esp_image: segment 1: paddr=0001a964 vaddr=3fc92600 size=02a40h ( 10816) load
+I (103) esp_image: segment 2: paddr=0001d3ac vaddr=40374000 size=02c6ch ( 11372) load
+I (110) esp_image: segment 3: paddr=00020020 vaddr=42000020 size=18c2ch (101420) map
+I (133) esp_image: segment 4: paddr=00038c54 vaddr=40376c6c size=0b8b0h ( 47280) load
+I (144) esp_image: segment 5: paddr=0004450c vaddr=600fe100 size=0001ch (    28) load
+I (150) boot: Loaded app from partition at offset 0x10000
+I (150) boot: Disabling RNG early entropy source...
+I (162) cpu_start: Multicore app
+I (171) cpu_start: Pro cpu start user code
+I (171) cpu_start: cpu freq: 160000000 Hz
+I (171) app_init: Application information:
+I (171) app_init: Project name:     ESP32_Timers
+I (175) app_init: App version:      1
+I (178) app_init: Compile time:     Dec 20 2026 22:07:50
+I (184) app_init: ELF file SHA256:  816dfc1af...
+I (188) app_init: ESP-IDF:          5.4.0
+I (192) efuse_init: Min chip rev:     v0.0
+I (195) efuse_init: Max chip rev:     v0.99 
+I (199) efuse_init: Chip rev:         v0.2
+I (203) heap_init: Initializing. RAM available for dynamic allocation:
+I (210) heap_init: At 3FC95930 len 00053DE0 (335 KiB): RAM
+I (215) heap_init: At 3FCE9710 len 00005724 (21 KiB): RAM
+I (220) heap_init: At 3FCF0000 len 00008000 (32 KiB): DRAM
+I (225) heap_init: At 600FE11C len 00001ECC (7 KiB): RTCRAM
+I (231) spi_flash: detected chip: mxic
+I (234) spi_flash: flash io: dio
+W (237) spi_flash: Detected size(16384k) larger than the size in the binary image header(8192k). Using the size in the binary image header.
+I (249) sleep_gpio: Configure to isolate all GPIO pins in sleep state
+I (255) sleep_gpio: Enable automatic switching of GPIO sleep configuration
+I (262) main_task: Started on CPU0
+I (282) main_task: Calling app_main()
+I (282) gpio: GPIO[4]| InputEn: 0| OutputEn: 1| OpenDrain: 0| Pullup: 0| Pulldown: 0| Intr:0 
+I (282) LED_TIMER: Reset reason: 6
+I (282) LED_TIMER: LED ON
+I (292) LED_TIMER: Timers and watchdog initialized
+I (292) main_task: Returned from app_main()
